@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-10",
   "apps": [
     {
       "name": "Netflix",
       "match": ["netflix"],
       "items": [
-        { "title": "The Murder of JonBenét Ramsey", "type": "Series", "year": 2026, "genre": "True crime drama", "date": "2026-12-10", "about": "Melissa McCarthy and Clive Owen lead a limited series revisiting the notorious unsolved JonBenét Ramsey case." },
-        { "title": "Pride and Prejudice", "type": "Series", "year": 2026, "genre": "Period romance", "date": "2026-12-03", "about": "Emma Corrin and Jack Lowden spar as Elizabeth and Darcy, with Olivia Colman as Mrs. Bennet. Six episodes." },
-        { "title": "La Bola Negra", "type": "Film", "year": 2026, "genre": "Spanish epic", "date": "2026-12-02", "about": "Penélope Cruz and Glenn Close headline a sweeping Spanish epic, out now." },
-        { "title": "In a Holidaze", "type": "Film", "year": 2026, "genre": "Holiday rom com", "date": "2026-12-02", "about": "Maddie Ziegler gets stuck reliving the same family cabin Christmas, over and over. Rob Lowe costars." },
-        { "title": "Trinity", "type": "Series", "year": 2026, "genre": "Thriller", "date": "2026-12-01", "about": "Gugu Mbatha Raw's naval officer digs up secrets that may tie Richard Madden's defense chief to a global threat." }
+        { "title": "Tantara", "type": "Series", "year": 2026, "genre": "Korean period drama", "date": "2026-12-11", "about": "Song Hye kyo and Gong Yoo chase fame in 1970s Korean showbiz. Part 2 lands December 18, Part 3 December 25." },
+        { "title": "Bad Day", "type": "Film", "year": 2026, "genre": "Comedy", "date": "2026-12-11", "about": "Cameron Diaz plays a single mom fighting to keep one promise to her daughter on the worst day of her life." },
+        { "title": "Proxies", "type": "Film", "year": 2026, "genre": "Spanish thriller", "date": "2026-12-11", "about": "A Christmas Eve confession to several murders drags Mario Casas and Blanca Suárez back into a case thought closed." },
+        { "title": "The Murder of JonBenét Ramsey", "type": "Series", "year": 2026, "genre": "True crime drama", "date": "2026-12-10", "about": "Melissa McCarthy and Clive Owen play the Ramsey parents, caught between grief and suspicion. Out now." },
+        { "title": "Permafrost", "type": "Film", "year": 2026, "genre": "Swedish crime thriller", "date": "2026-12-10", "about": "Two mismatched detectives race to stop an attack on the Nobel Prize ceremony in Stockholm." }
       ]
     },
     {
