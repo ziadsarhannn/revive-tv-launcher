@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "apps": [
     {
       "name": "Netflix",
       "match": ["netflix"],
       "items": [
-        { "title": "Tantara", "type": "Series", "year": 2026, "genre": "Korean period drama", "date": "2026-12-11", "about": "Song Hye kyo and Gong Yoo chase fame in 1970s Korean showbiz. Part 2 lands December 18, Part 3 December 25." },
-        { "title": "Bad Day", "type": "Film", "year": 2026, "genre": "Comedy", "date": "2026-12-11", "about": "Cameron Diaz plays a single mom fighting to keep one promise to her daughter on the worst day of her life." },
-        { "title": "Proxies", "type": "Film", "year": 2026, "genre": "Spanish thriller", "date": "2026-12-11", "about": "A Christmas Eve confession to several murders drags Mario Casas and Blanca Suárez back into a case thought closed." },
-        { "title": "The Murder of JonBenét Ramsey", "type": "Series", "year": 2026, "genre": "True crime drama", "date": "2026-12-10", "about": "Melissa McCarthy and Clive Owen play the Ramsey parents, caught between grief and suspicion. Out now." },
-        { "title": "Permafrost", "type": "Film", "year": 2026, "genre": "Swedish crime thriller", "date": "2026-12-10", "about": "Two mismatched detectives race to stop an attack on the Nobel Prize ceremony in Stockholm." }
+        { "title": "Chasing Shadows", "titleAr": "النصّاب", "type": "Series", "year": 2026, "genre": "Arabic crime thriller", "date": "2026-12-18", "about": "A Kuwaiti con man keeps swapping names, even behind bars, while a detective closes in. Inspired by true events." },
+        { "title": "Ray Gunn", "type": "Film", "year": 2026, "genre": "Animated sci fi noir", "date": "2026-12-18", "about": "Brad Bird's retro future detective story. Sam Rockwell's private eye meets Scarlett Johansson's star Venus Nova." },
+        { "title": "Tantara (Part 2)", "type": "Series", "year": 2026, "genre": "Korean period drama", "date": "2026-12-18", "about": "Song Hye kyo and Gong Yoo keep chasing music fame in postwar Korea. The final part lands Christmas Day." },
+        { "title": "Beyond Society", "type": "Docuseries", "year": 2026, "genre": "True story", "date": "2026-12-18", "about": "Survivors of the 1972 Andes plane crash and their families recount life after rescue. Created by J.A. Bayona." },
+        { "title": "Give Me Some Sugah", "type": "Film", "year": 2026, "genre": "Drama", "date": "2026-12-16", "about": "Taraji P. Henson plays real Chicago bakery owner Lenore Lindsey, with Joey Bada$$ and Aunjanue Ellis Taylor." }
       ]
     },
     {
