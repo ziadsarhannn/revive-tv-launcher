@@ -1,46 +1,47 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-24",
   "apps": [
     {
       "name": "Netflix",
       "match": ["netflix"],
       "items": [
-        { "title": "Chasing Shadows", "titleAr": "النصّاب", "type": "Series", "year": 2026, "genre": "Arabic crime thriller", "date": "2026-12-18", "about": "A Kuwaiti con man keeps swapping names, even behind bars, while a detective closes in. Inspired by true events." },
-        { "title": "Ray Gunn", "type": "Film", "year": 2026, "genre": "Animated sci fi noir", "date": "2026-12-18", "about": "Brad Bird's retro future detective story. Sam Rockwell's private eye meets Scarlett Johansson's star Venus Nova." },
-        { "title": "Tantara (Part 2)", "type": "Series", "year": 2026, "genre": "Korean period drama", "date": "2026-12-18", "about": "Song Hye kyo and Gong Yoo keep chasing music fame in postwar Korea. The final part lands Christmas Day." },
-        { "title": "Beyond Society", "type": "Docuseries", "year": 2026, "genre": "True story", "date": "2026-12-18", "about": "Survivors of the 1972 Andes plane crash and their families recount life after rescue. Created by J.A. Bayona." },
-        { "title": "Give Me Some Sugah", "type": "Film", "year": 2026, "genre": "Drama", "date": "2026-12-16", "about": "Taraji P. Henson plays real Chicago bakery owner Lenore Lindsey, with Joey Bada$$ and Aunjanue Ellis Taylor." }
+        {"title": "Tantara (Part 3)", "type": "Series", "year": 2026, "genre": "Korean period drama", "date": "2026-12-25", "about": "The final episodes of Song Hye kyo and Gong Yoo's postwar music drama land on Christmas Day."},
+        {"title": "Mission: Cross 2", "type": "Film", "year": 2026, "genre": "Korean action comedy", "date": "2026-12-25", "about": "Hwang Jung min and Yum Jung ah are back as a syndicate targets Korea's cultural treasures."},
+        {"title": "Emily in Paris (Season 6)", "type": "Series", "year": 2026, "genre": "Romantic comedy", "date": "2026-12-24", "about": "The final season. Emily juggles career, romance and Paris life one last time."},
+        {"title": "The Further Mis-Adventures of Cliff Booth", "type": "Film", "year": 2026, "genre": "Comedy", "date": "2026-12-23", "about": "David Fincher directs a Tarantino script. Brad Pitt's stuntman drifts through odd jobs in 1977 Los Angeles."},
+        {"title": "Chasing Shadows", "titleAr": "النصّاب", "type": "Series", "year": 2026, "genre": "Arabic crime thriller", "date": "2026-12-18", "about": "A Kuwaiti con man keeps swapping names, even behind bars, while a detective closes in. Inspired by true events."}
       ]
     },
     {
       "name": "Shahid",
       "match": ["shahid"],
       "items": [
-        { "title": "El Qatel Yerfa Eido", "titleAr": "القاتل يرفع إيده", "type": "Series", "year": 2026, "genre": "Social comedy", "date": null, "about": "Ahmed Eid, Mirna Gamil and Bayoumi Fouad team up for a 15 episode comedy, expected this month." },
-        { "title": "Beit Baba 2", "titleAr": "بيت بابا 2", "type": "Series", "year": 2026, "genre": "Family comedy", "date": "2026-12-01", "about": "Asaad fights to win back the family that walked out on him. 25 episodes, also on MBC Masr." },
-        { "title": "Anbar El Mot", "titleAr": "عنبر الموت", "type": "Series", "year": 2026, "genre": "Crime thriller", "date": "2026-11-26", "about": "Menna Shalaby plays a death row nurse in a story drawn from a real Alexandria case. Finale December 17." },
-        { "title": "El Kalam Ala Eh?! Awel Leila", "titleAr": "الكلام على إيه؟! أول ليلة", "type": "Film", "year": 2026, "genre": "Comedy", "date": "2026-11-19", "about": "Four couples, one wedding night, endless chaos. Ahmed Hatem and Aya Samaha lead a stacked comic cast." },
-        { "title": "Al Qaid", "titleAr": "القيد", "type": "Film", "year": 2025, "genre": "Desert revenge drama", "date": null, "about": "Saud crosses the 1920s Arabian desert hunting Rimah and his men. Saudi epic with Yaqoub Al Farhan, coming soon." }
+        {"title": "Orooq El Malh", "titleAr": "عروق الملح", "type": "Series", "year": 2026, "genre": "Saudi crime thriller", "date": "2026-12-17", "about": "A hacking case drags a hothead lieutenant into a money laundering ring tied to arms. A Shahid original."},
+        {"title": "Beit Baba 2", "titleAr": "بيت بابا 2", "type": "Series", "year": 2026, "genre": "Family comedy", "date": "2026-12-01", "about": "Asaad fights to win back the family that walked out on him. 25 episodes, also on MBC Masr."},
+        {"title": "Anbar El Mot", "titleAr": "عنبر الموت", "type": "Series", "year": 2026, "genre": "Crime thriller", "date": "2026-11-26", "about": "Menna Shalaby plays a death row nurse in a story drawn from a real Alexandria case. Finale December 17."},
+        {"title": "El Kalam Ala Eh?! Awel Leila", "titleAr": "الكلام على إيه؟! أول ليلة", "type": "Film", "year": 2026, "genre": "Comedy", "date": "2026-11-19", "about": "Four couples, one wedding night, endless chaos. Ahmed Hatem and Aya Samaha lead a stacked comic cast."},
+        {"title": "Al Qaid", "titleAr": "القيد", "type": "Film", "year": 2025, "genre": "Desert revenge drama", "date": null, "about": "Saud crosses the 1920s Arabian desert hunting Rimah and his men. Saudi epic with Yaqoub Al Farhan, coming soon."}
       ]
     },
     {
       "name": "Yango Play",
       "match": ["yango"],
       "items": [
-        { "title": "Alam Eftradi", "titleAr": "عالم افتراضي", "type": "Series", "year": 2026, "genre": "Social suspense", "date": "2026-12-03", "about": "A history teacher's world caves in after a shock involving his son. Fathy Abdel Wahab leads 15 episodes." },
-        { "title": "El Gawahergy", "titleAr": "الجواهرجي", "type": "Film", "year": 2026, "genre": "Comedy", "date": "2026-11-19", "about": "Mohamed Henedy and Mona Zaki are a bickering couple whose marriage counselling only makes things worse." },
-        { "title": "Khally Balak Men Nafsak", "titleAr": "خلي بالك من نفسك", "type": "Film", "year": 2026, "genre": "Comedy", "date": "2026-11-05", "about": "Ahmed El Sakka plays a commitment shy radio host who falls for Yasmine Abdel Aziz, an arms dealer." },
-        { "title": "Khamseen Khamseen (50/50)", "titleAr": "خمسين خمسين", "type": "Series", "year": 2026, "genre": "Comedy crime", "date": null, "about": "Kinda Alloush leads a gang through one chaotic adventure after another, now streaming in full." }
+        {"title": "Alam Eftradi", "titleAr": "عالم افتراضي", "type": "Series", "year": 2026, "genre": "Social suspense", "date": "2026-12-03", "about": "A history teacher's world caves in after a shock involving his son. Fathy Abdel Wahab leads 15 episodes."},
+        {"title": "El Gawahergy", "titleAr": "الجواهرجي", "type": "Film", "year": 2026, "genre": "Comedy", "date": "2026-11-19", "about": "Mohamed Henedy and Mona Zaki are a bickering couple whose marriage counselling only makes things worse."},
+        {"title": "Khally Balak Men Nafsak", "titleAr": "خلي بالك من نفسك", "type": "Film", "year": 2026, "genre": "Comedy", "date": "2026-11-05", "about": "Ahmed El Sakka plays a commitment shy radio host who falls for Yasmine Abdel Aziz, an arms dealer."},
+        {"title": "Khamseen Khamseen (50/50)", "titleAr": "خمسين خمسين", "type": "Series", "year": 2026, "genre": "Comedy crime", "date": null, "about": "Kinda Alloush leads a gang through one chaotic adventure after another, now streaming in full."}
       ]
     },
     {
       "name": "WATCH IT",
       "match": ["watch it", "watchit"],
       "items": [
-        { "title": "Sakret El Hob", "titleAr": "سكرة الحب", "type": "Series", "year": 2026, "genre": "Romantic suspense", "date": "2026-12-06", "about": "War scarred lives in Syria and Lebanon collide in love. 30 episodes, new ones Sunday to Wednesday." },
-        { "title": "Dawlet El Telawa (Season 2)", "titleAr": "دولة التلاوة", "type": "Special", "year": 2026, "genre": "Quran recitation contest", "date": "2026-11-13", "about": "32 reciters from across Egypt compete. New episodes every Friday and Saturday night until Ramadan." },
-        { "title": "Dafneenah Sawa", "titleAr": "دافنينه سوا", "type": "Series", "year": 2026, "genre": "Comedy adventure", "date": "2026-10-28", "about": "Two ex thieves take security jobs at the compound built over the treasure they buried. Ten episodes." },
-        { "title": "Walad El Lazina", "titleAr": "ولاد اللذينة", "type": "Series", "year": 2026, "genre": "Suspense drama", "date": null, "about": "A young man's life spirals after he falls for the wrong girl." }
+        {"title": "Midterm", "titleAr": "ميدتيرم", "type": "Series", "year": 2026, "genre": "Youth drama", "date": "2026-12-07", "about": "Yasmina El Abd leads a drama about campus life and the pressures young people face. Also on Shahid."},
+        {"title": "Sakret El Hob", "titleAr": "سكرة الحب", "type": "Series", "year": 2026, "genre": "Romantic suspense", "date": "2026-12-06", "about": "War scarred lives in Syria and Lebanon collide in love. 30 episodes, new ones Sunday to Wednesday."},
+        {"title": "Dawlet El Telawa (Season 2)", "titleAr": "دولة التلاوة", "type": "Special", "year": 2026, "genre": "Quran recitation contest", "date": "2026-11-13", "about": "32 reciters from across Egypt compete. New episodes every Friday and Saturday night until Ramadan."},
+        {"title": "Dafneenah Sawa", "titleAr": "دافنينه سوا", "type": "Series", "year": 2026, "genre": "Comedy adventure", "date": "2026-10-28", "about": "Two ex thieves take security jobs at the compound built over the treasure they buried. Ten episodes."},
+        {"title": "Walad El Lazina", "titleAr": "ولاد اللذينة", "type": "Series", "year": 2026, "genre": "Suspense drama", "date": null, "about": "A young man's life spirals after he falls for the wrong girl."}
       ]
     }
   ]
