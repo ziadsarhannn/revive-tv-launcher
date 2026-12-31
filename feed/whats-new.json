@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "apps": [
     {
       "name": "Netflix",
       "match": ["netflix"],
       "items": [
-        {"title": "Tantara (Part 3)", "type": "Series", "year": 2026, "genre": "Korean period drama", "date": "2026-12-25", "about": "The final episodes of Song Hye kyo and Gong Yoo's postwar music drama land on Christmas Day."},
+        {"title": "Dubai Bling (Season 4)", "type": "Series", "year": 2027, "genre": "Reality", "date": "2027-01-07", "about": "Dubai's flashiest crew returns with new faces, fresh rivalries and alliances that flip overnight. DJ Bliss sits this one out."},
+        {"title": "The Twin", "type": "Series", "year": 2027, "genre": "Crime thriller", "date": "2027-01-01", "about": "Jamie Dornan plays identical twins in a six part thriller set on the Isle of Skye."},
         {"title": "Mission: Cross 2", "type": "Film", "year": 2026, "genre": "Korean action comedy", "date": "2026-12-25", "about": "Hwang Jung min and Yum Jung ah are back as a syndicate targets Korea's cultural treasures."},
-        {"title": "Emily in Paris (Season 6)", "type": "Series", "year": 2026, "genre": "Romantic comedy", "date": "2026-12-24", "about": "The final season. Emily juggles career, romance and Paris life one last time."},
         {"title": "The Further Mis-Adventures of Cliff Booth", "type": "Film", "year": 2026, "genre": "Comedy", "date": "2026-12-23", "about": "David Fincher directs a Tarantino script. Brad Pitt's stuntman drifts through odd jobs in 1977 Los Angeles."},
         {"title": "Chasing Shadows", "titleAr": "النصّاب", "type": "Series", "year": 2026, "genre": "Arabic crime thriller", "date": "2026-12-18", "about": "A Kuwaiti con man keeps swapping names, even behind bars, while a detective closes in. Inspired by true events."}
       ]
